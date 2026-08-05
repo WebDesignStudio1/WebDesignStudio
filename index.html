@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WebDesign Studio | Moderne Websites</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",Arial,sans-serif;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+background:#050816;
+color:white;
+
+}
+
+
+
+/* Navigation */
+
+nav{
+
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(5,8,22,.85);
+backdrop-filter:blur(10px);
+z-index:100;
+
+}
+
+
+.logo{
+
+font-size:25px;
+font-weight:800;
+color:#6c63ff;
+
+}
+
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin-left:25px;
+
+}
+
+
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background:
+radial-gradient(circle at top,#444cff55,transparent 45%);
+
+}
+
+
+.hero h1{
+
+font-size:65px;
+max-width:950px;
+
+}
+
+
+.hero span{
+
+color:#6c63ff;
+
+}
+
+
+.hero p{
+
+font-size:22px;
+color:#ccc;
+margin-top:25px;
+
+}
+
+
+
+.btn{
+
+display:inline-block;
+margin-top:35px;
+padding:16px 35px;
+background:#6c63ff;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+
+}
+
+
+.btn:hover{
+
+transform:scale(1.05);
+background:#8a83ff;
+
+}
+
+
+
+
+/* Bereiche */
+
+
+section{
+
+padding:90px 10%;
+
+}
+
+
+.title{
+
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+
+}
+
+
+
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+
+
+.card{
+
+background:#11182d;
+padding:35px;
+border-radius:20px;
+border:1px solid #ffffff10;
+transition:.3s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-8px);
+border-color:#6c63ff;
+
+}
+
+
+.card h3{
+
+color:#6c63ff;
+margin-bottom:15px;
+
+}
+
+
+
+
+/* Angebot */
+
+
+.offer{
+
+background:#11182d;
+border-radius:25px;
+text-align:center;
+
+}
+
+
+.offer strong{
+
+color:#6c63ff;
+
+}
+
+
+
+
+/* Impressum */
+
+
+.impressum{
+
+background:#02030a;
+line-height:1.7;
+
+}
+
+
+.impressum h2{
+
+color:#6c63ff;
+margin-top:25px;
+
+}
+
+
+
+
+footer{
+
+background:#000;
+padding:30px;
+text-align:center;
+color:#aaa;
+
+}
+
+
+
+footer a{
+
+color:#6c63ff;
+
+}
+
+
+
+
+@media(max-width:700px){
+
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+
+nav a{
+
+display:none;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+
+<div class="logo">
+WebDesign Studio
+</div>
+
+
+<div>
+
+<a href="#leistungen">Leistungen</a>
+
+<a href="#beispiele">Beispiele</a>
+
+<a href="#kontakt">Kontakt</a>
+
+<a href="#impressum">Impressum</a>
+
+
+</div>
+
+
+</nav>
+
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+
+<h1>
+
+Ich erstelle
+<span>moderne Websites</span>
+für kleine Unternehmen
+
+</h1>
+
+
+<p>
+
+Professionelles Design • schnelle Umsetzung • faire Aufwandsentschädigung
+
+</p>
+
+
+<a href="#kontakt" class="btn">
+
+Website anfragen
+
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="leistungen">
+
+
+<h2 class="title">
+Meine Leistungen
+</h2>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+🌐 Moderne Websites
+</h3>
+
+<p>
+
+Ich erstelle Webseiten, die auf Handy,
+Tablet und Computer gut aussehen.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+✨ Professionelles Design
+</h3>
+
+<p>
+
+Klare Designs mit modernen Farben,
+Animationen und schöner Struktur.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+🚀 Schnelle Erstellung
+</h3>
+
+<p>
+
+Durch moderne Werkzeuge kann ich
+effizient und kostengünstig arbeiten.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="offer">
+
+
+<h2>
+
+Faire Zusammenarbeit
+
+</h2>
+
+
+<br>
+
+
+<p>
+
+Ich bin kein großes Unternehmen und verlange
+keine hohen Agenturpreise.
+
+<br><br>
+
+Für meine Arbeit berechne ich lediglich eine
+
+<strong>
+faire Aufwandsentschädigung
+</strong>.
+
+<br><br>
+
+Mein Ziel ist es, kleinen Unternehmen zu helfen,
+online professioneller aufzutreten.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="beispiele">
+
+
+<h2 class="title">
+
+Beispielprojekte
+
+</h2>
+
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+
+<h3>
+✂ Friseur Website
+</h3>
+
+
+<p>
+
+Eine moderne Beispielseite für einen
+Premium-Friseursalon.
+
+</p>
+
+
+<a class="btn" 
+href="https://webdesignstudio1.github.io/Friseur./"
+target="_blank">
+
+Ansehen
+
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="kontakt" class="contact">
+
+
+<h2 class="title">
+
+Kontakt
+
+</h2>
+
+
+
+<p>
+
+Du möchtest eine moderne Website?
+
+</p>
+
+
+<br>
+
+
+<p>
+
+📧 DEINE EMAIL
+
+</p>
+
+
+<br>
+
+
+<a class="btn">
+
+Nachricht senden
+
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="impressum" class="impressum">
+
+
+<h2>
+
+Impressum
+
+</h2>
+
+
+
+<p>
+
+Angaben gemäß den gesetzlichen Vorschriften:
+
+</p>
+
+
+
+<h2>
+
+
+
+
+<h2>
+
+Kontakt
+
+</h2>
+
+
+<p>
+
+E-Mail:
+w.studio@gmx.at
+
+
+
+</p>
+
+
+
+
+<h2>
+
+Haftung für Inhalte
+
+</h2>
+
+
+<p>
+
+Die Inhalte dieser Website wurden sorgfältig erstellt.
+Für die Richtigkeit, Vollständigkeit und Aktualität
+kann jedoch keine Gewähr übernommen werden.
+
+</p>
+
+
+
+
+<h2>
+
+Haftung für Links
+
+</h2>
+
+
+<p>
+
+Für externe Links und deren Inhalte sind die jeweiligen
+Betreiber verantwortlich.
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+© 2026 WebDesign Studio
+
+</p>
+
+
+<br>
+
+
+<a href="#impressum">
+
+Impressum
+
+</a>
+
+
+</footer>
+
+
+
+</body>
+
+</html>
